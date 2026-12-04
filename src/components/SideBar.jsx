@@ -1,9 +1,11 @@
 function SideBar() {
     return (
         <aside>
-            <a href="/">Home</a>
-            <a href="/aboutme">About</a>
-            <a href="/links">Links</a>
+            <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/aboutme">About Me</a></li>
+            <li><a href="/links">Links</a></li>
+            </ul>
         </aside>
     )
 }
