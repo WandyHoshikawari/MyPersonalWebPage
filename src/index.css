@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: 'Quantico', sans-serif;
+}
+
+main{
+    display: flex;
+    
+}
+
+.app-container{
+    display: flex;
+    min-height: 100vh;
+    justify-content: flex-start;
+}
+
+.app-container  main, .app-container article{
+    flex: 1;
+    min-width: 0;
+    margin-left: 24px;
+}

@@ -1,4 +1,4 @@
-import LoadingScreen from "../components/LoadingScreen"
+import LoadingScreen from "../../components/LoadingScreen/LoadingScreen"
 
 function Index() {
     return (
@@ -6,6 +6,7 @@ function Index() {
             <LoadingScreen />
             <h1>Welcome to My Personal Web Page</h1>
             <a href="/aboutme">About Me</a>
+            <a href="/artwork">Artwork</a>
             <a href="/links">Links</a>
         </main>
     )
